@@ -9,6 +9,7 @@ Proyectos publicados desde [mi portafolio](https://portafolio-oscarivan.vercel.a
 - [importador-dsers](./importador-dsers)
 - [monitor-huellero](./monitor-huellero)
 - [monitoreo-sharepoint](./monitoreo-sharepoint)
+- [nemi-optimizer](./nemi-optimizer)
 - [sanithelp-capacitaciones](./sanithelp-capacitaciones)
 - [shopify-app-template---react-router](./shopify-app-template---react-router)
 - [sitio-sst-movid](./sitio-sst-movid)

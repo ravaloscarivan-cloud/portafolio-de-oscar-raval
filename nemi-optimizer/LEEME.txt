@@ -1,0 +1,6 @@
+NEMI OPTIMIZER v3.0 - carpeta unica (portable)
+
+1. Copie esta carpeta completa al PC (USB, red, escritorio remoto...).
+2. Abra INICIAR.bat, escriba la clave de acceso y acepte el permiso de Administrador.
+No necesita instalacion: trae su propio Python portable (carpeta python).
+Al cerrar la ventana el programa se apaga solo. Para quitarlo del PC basta con borrar esta carpeta.
